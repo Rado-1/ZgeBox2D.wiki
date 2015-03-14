@@ -1,4 +1,4 @@
-# ZgeBox2D Library - How to Compile #
+# ZgeBox2D Library - How to Build #
 
 Note: By \<homedir\> is meant the directory where the ZgeBox2D sources are extracted on your computer.
 
