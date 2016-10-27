@@ -1,3 +1,18 @@
+# v1.0 (2016-10-27) #
+
+Fixed:
+  * ZGE external library - int checged to xptr for objects; can now be compiled also for 64bit. 
+  * Android building.
+
+Changed:
+  * Updated to Box2D GitHub master.
+  * Improved Testbed ZGE project.
+  * Improved Code::Block project.
+
+Added:
+  * VS 2015 project.
+  * Missing files to git repo.
+
 # v0.92 (2014-09-15) #
 
 Changed:
