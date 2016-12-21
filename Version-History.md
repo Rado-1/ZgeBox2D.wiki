@@ -1,3 +1,8 @@
+# v1.1 (2016-12-21) #
+
+Added:
+  * Functions zb2GetLinearVelocity(), zb2GetAngularVelocity(), zb2SetCollisionSensor(), zb2GetNextCollidedBody().
+
 # v1.0 (2016-10-27) #
 
 Fixed:
